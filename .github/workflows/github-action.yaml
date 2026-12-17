@@ -64,4 +64,5 @@ jobs:
         run: |
           git config --global user.email "github-actions@users.noreply.github.com"
           git config --global user.name "github-actions"
-          git ftp push --force --syncroot site/ --user "$FTP_USER" --passwd "$FTP_PW" "$FTP_HOST/site"
+          echo "ssl-reqd" >> ~/.curlrc
+          git ftp push --force --syncroot site/ --user "$FTP_USER" --passwd "$FTP_PW" "ftpes://$FTP_HOST/site"
