@@ -77,8 +77,8 @@ nav:
             - Display Issues: 'troubleshooting/render_issues.md'       
             - Folder browser only showing desktop: 'troubleshooting/folder_browser_only_desktop.md'
         - Glossary: 'glossary.md'
-        - License: 'license.md'
-        - 3rd-Party-Licenses: '3rd-party-license.md'
+        - License: 'licensing.md'
+        - 3rd-Party-Licenses: '3rd-party-notices.md'
     - Quick Start:
         - UI Overview: 'quickstart/uioverview.md'
         - Connecting Your Equipment: 'quickstart/equipment.md'
