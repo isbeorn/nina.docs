@@ -27,6 +27,11 @@ The latter option will make N.I.N.A. slew your mount to the location where it wa
 This allows skipping the star alignment process that is typically done during a mount's start-up process.
 For precise centering with a given error margin, use the "Repeat until error <" option.
 
+The mount needs to be tracking when Sync or Reslew To Target is enabled. If it is not, N.I.N.A. asks whether to start tracking and continue before it takes the image. Answering "No" cancels the plate solve.
+To skip this question, enable "Start tracking automatically" below the Sync option. This setting is saved in the profile and is off by default.
+If the mount is parked, N.I.N.A. shows a message and does not take an image. Unpark the mount and try again.
+These checks do not apply when "No Sync" is enabled in the telescope options.
+
 
 
 ## Automatic Plate Solving
